@@ -25,7 +25,7 @@ AquaPlay is a player only and comes with no channels or content: you need a play
 
 ## Updating
 
-Do the same again: the code 1167505 always gives the newest version. It installs over the old one and keeps your playlists and settings. (From Google Play, updates are automatic.)
+From version 1.0.55 this copy updates itself: once a day it asks GitHub for the newest release, downloads it, checks it and asks Install now or Later; your playlists and settings stay. To update an older copy, do the same again: the code 1167505 always gives the newest version. It installs over the old one and keeps your playlists and settings. (From Google Play, updates are automatic.)
 
 ## What it does
 
@@ -33,13 +33,15 @@ Do the same again: the code 1167505 always gives the newest version. It installs
 - Live TV with groups, favourites and recently watched, the schedule beside the list or a guide grid, reminders and search across channels and programmes
 - CH+ and CH- can page the channel list a page at a time, either way round
 - Stream quality for each channel, and a channel's guide chosen by hand
+- A number pad on the screen for remotes without digit keys, and a programme's episode number and title in the guide
 - Catch-up where your provider has it: replay programmes, start one over, rewind live TV
 - A channel, film or episode that drops reconnects by itself, films and episodes from where they stopped
 - Movies & Series: sort, hide watched, jump by letter, Continue watching, Skip intro and Up next, Simkl
 - A page for each film, with its story, cast and director, and series in the same look with a row of episodes
+- Movies & Series sorted as your provider sends them, newest added, A to Z, year or rating, with a Default sort of your own
 - Subtitles in a panel beside the picture, found online (OpenSubtitles), with sync, size and colour
 - A choice of player for films, series, catch-up and channels: Auto, ExoPlayer or Nova
-- 17 languages, no advertisements, no tracking, no account
+- 25 languages, no advertisements, no tracking, no account
 
 ## Free and Premium
 
