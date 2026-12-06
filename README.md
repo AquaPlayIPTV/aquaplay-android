@@ -25,7 +25,7 @@ AquaPlay is a player only and comes with no channels or content: you need a play
 
 ## Updating
 
-From version 1.0.55 this copy updates itself: once a day it asks GitHub for the newest release, downloads it, checks it and asks Install now or Later; your playlists and settings stay. To update an older copy, do the same again: the code 1167505 always gives the newest version. It installs over the old one and keeps your playlists and settings. (From Google Play, updates are automatic.)
+From version 1.0.55 this copy updates itself: it asks GitHub for the newest release each time it opens, downloads it and checks it; on Android 12 and later it installs it by itself in the background, on older Android and Fire TV it asks Install now or Later; your playlists and settings stay. To update an older copy, do the same again: the code 1167505 always gives the newest version. It installs over the old one and keeps your playlists and settings. (From Google Play, updates are automatic.)
 
 ## What it does
 
@@ -37,9 +37,11 @@ From version 1.0.55 this copy updates itself: once a day it asks GitHub for the 
 - Catch-up where your provider has it: replay programmes, start one over, rewind live TV
 - A channel, film or episode that drops reconnects by itself, films and episodes from where they stopped
 - Movies & Series: sort, hide watched, jump by letter, Continue watching, Skip intro and Up next, Simkl
-- A page for each film, with its story, cast and director, and series in the same look with a row of episodes
+- A page for each film, with its story, cast and director, and series in the same look with their cast and director and a row of episodes
+- OK over a film or an episode shows the info bar first, with Pause ready; OK again pauses
 - Movies & Series sorted as your provider sends them, newest added, A to Z, year or rating, with a Default sort of your own
-- Subtitles in a panel beside the picture, found online (OpenSubtitles), with sync, size and colour
+- Subtitles in a panel beside the picture, found online (OpenSubtitles), with sync, size and colour; the remote's Subtitle and Audio buttons step through the tracks
+- Four text sizes up to Extra large, and the guide's channel logos there from the moment the list opens
 - A choice of player for films, series, catch-up and channels: Auto, ExoPlayer or Nova
 - 25 languages, no advertisements, no tracking, no account
 
