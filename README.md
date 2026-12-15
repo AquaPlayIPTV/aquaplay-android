@@ -50,7 +50,7 @@ From version 1.0.55 this copy updates itself: it asks GitHub for the newest rele
 
 ## Free and Premium
 
-Everyday watching with one playlist is free and complete. Premium adds the extras, all together for one price: **$5 a month, $10 a year or $25 for good**, bought through Google Play, with a free 7-day trial there.
+Everyday watching with one playlist is free and complete. Premium adds the extras, all together for one price: **$5 a month, $15 a year or $25 for good**, bought through Google Play, with a free 7-day trial there.
 
 Premium includes: multi-view (up to four channels at once), recording, more than one playlist with All favourites from all of them, and sending to another TV, your own channel groups, hiding channels with no guide, backup and restore, catch-up further back than the last day, the TV Catalogue beyond today and reminders, more than one guide read together, profiles, the parental PIN and locked channels, your own channel numbers and remote buttons, the sleep timer and delay warning, subtitles found online, more subtitle styles and subtitles from your phone, and the OLED and Custom themes. The full list is on the [Free and Premium page](https://dolev24.github.io/aquaplay-iptv/features.html).
 
