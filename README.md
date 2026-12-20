@@ -31,13 +31,15 @@ From version 1.0.55 this copy updates itself: it asks GitHub for the newest rele
 
 - M3U playlists, Xtream Codes accounts and MAG (Stalker) portals; set up from your phone by scanning a code on the TV; an Xtream account can have a guide (EPG) address of its own
 - Live TV with groups, favourites and recently watched, the schedule beside the list or a guide grid, reminders and search across channels and programmes
+- Categories in the TV Catalogue (films, sport, news and more) and programme pictures (Premium), where your guide has them
+- Reload a playlist on its own, or together with its guide; a catch-up type for each playlist
 - Hide channels with no guide (Premium), and press Left or Right on the list to change group (settings)
 - CH+ and CH- can page the channel list a page at a time, either way round
 - Stream quality for each channel, and a channel's guide chosen by hand
 - A number pad on the screen for remotes without digit keys, and a programme's episode number and title in the guide
 - Catch-up where your provider has it: replay programmes, start one over, rewind live TV; when a programme ends, keep watching or go back
 - A channel, film or episode that drops reconnects by itself, films and episodes from where they stopped
-- Movies & Series: sort, hide watched, jump by letter, Continue watching, Skip intro and Up next, Simkl
+- Movies & Series: sort, hide watched, jump by letter, Continue watching and Recently watched, which you can clear, Skip intro and Up next, Simkl
 - A page for each film, with its story, cast and director, and series in the same look with their cast and director and a row of episodes
 - Films and series from addons you add, with the address sent from your phone; trailers play inside AquaPlay
 - Captions (CC) on more live channels
@@ -52,7 +54,7 @@ From version 1.0.55 this copy updates itself: it asks GitHub for the newest rele
 
 Everyday watching with one playlist is free and complete. Premium adds the extras, all together for one price: **$5 a month, $15 a year or $25 for good**, bought through Google Play, with a free 7-day trial there.
 
-Premium includes: multi-view (up to four channels at once), recording, more than one playlist with All favourites from all of them, and sending to another TV, your own channel groups, hiding channels with no guide, backup and restore, catch-up further back than the last day, the TV Catalogue beyond today and reminders, more than one guide read together, profiles, the parental PIN and locked channels, your own channel numbers and remote buttons, the sleep timer and delay warning, subtitles found online, more subtitle styles and subtitles from your phone, and the OLED and Custom themes. The full list is on the [Free and Premium page](https://dolev24.github.io/aquaplay-iptv/features.html).
+Premium includes: multi-view (up to four channels at once, from any of your playlists), recording with a full-screen Recordings page, more than one playlist with All favourites from all of them, and sending to another TV, your own channel groups, hiding channels with no guide, programme pictures, backup and restore, catch-up further back than the last day, the TV Catalogue beyond today and reminders, more than one guide read together, profiles, the parental PIN and locked channels, your own channel numbers and remote buttons, the sleep timer and delay warning, subtitles found online, more subtitle styles and subtitles from your phone, and the OLED and Custom themes. The full list is on the [Free and Premium page](https://dolev24.github.io/aquaplay-iptv/features.html).
 
 **Installed with Downloader there is no free trial, and on a device without Google Play, such as a Fire TV Stick, Premium cannot be bought.** Everything else in AquaPlay is free.
 
